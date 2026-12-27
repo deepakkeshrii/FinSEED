@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.scss";
 import { AuthProvider } from "./providers";
 import { NavBar } from "../components/NavBar";
