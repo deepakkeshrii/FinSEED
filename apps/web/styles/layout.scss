@@ -1,0 +1,44 @@
+.fs-disclaimer-banner {
+  background: #fff3cd;
+  border-bottom: 1px solid #ffe69c;
+  color: #664d03;
+  font-size: 0.875rem;
+  padding: 0.4rem 1rem;
+  text-align: center;
+}
+
+.fs-page-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.fs-page-content {
+  flex: 1;
+}
+
+.fs-provenance-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  color: #fff;
+
+  &[data-provenance="SIMULATED"] {
+    background-color: $fs-sim-badge-color;
+  }
+
+  &[data-provenance="HISTORICAL"] {
+    background-color: $fs-historical-badge-color;
+  }
+
+  &[data-provenance="DELAYED"],
+  &[data-provenance="LIVE"] {
+    background-color: $fs-illustrative-badge-color;
+  }
+}

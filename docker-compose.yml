@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: finseed
+      POSTGRES_PASSWORD: finseed
+      POSTGRES_DB: finseed
+    ports:
+      - "5432:5432"
+    volumes:
+      - finseed-postgres:/var/lib/postgresql/data
+
+volumes:
+  finseed-postgres:

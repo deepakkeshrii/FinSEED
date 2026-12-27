@@ -1,0 +1,45 @@
+# Dependencies and package artifacts
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and local tooling
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.cache/
+
+# Generated or local database files
+*.sqlite
+*.sqlite3
+*.db
+postgres-data/
+
+# Internal planning and AI-assisted authoring files
+ARCHITECTURE.md
+REQUIREMENTS.md
+SETUP.md
+AGENTS.md
+CLAUDE.md
+**/AGENTS.md
+**/CLAUDE.md
+**/*.md
+**/README.md
+!/README.md
